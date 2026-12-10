@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arte Xávega · Que tradições correm o risco de desaparecer? · Colégio de Lamas</title>
+  <meta name="description" content="Projeto OTO do Colégio de Lamas. A Arte Xávega, em Esmoriz, e a pergunta: que tradições ou costumes correm o risco de desaparecer pela influência de culturas externas?">
+  <meta name="theme-color" content="#08142b">
+  <meta property="og:title" content="Arte Xávega · Colégio de Lamas">
+  <meta property="og:description" content="Que tradições ou costumes correm o risco de desaparecer pela influência de culturas externas?">
+  <meta property="og:image" content="assets/filme-entardecer.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/emblema.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+  <div class="progress-line" aria-hidden="true"><i id="progress"></i></div>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="#pergunta" aria-label="Colégio de Lamas, início">
+        <img class="logo-light" src="assets/logo-colegio-claro.png" alt="Colégio de Lamas">
+        <img class="logo-dark" src="assets/logo-colegio.png" alt="" aria-hidden="true">
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Capítulos">
+        <ol>
+          <li><a href="#tema">Tema</a></li>
+          <li><a href="#arte">A arte</a></li>
+          <li><a href="#risco">O risco</a></li>
+          <li><a href="#arquivo">Arquivo</a></li>
+          <li><a href="#trabalhos">Trabalhos</a></li>
+          <li><a href="#inquerito">Inquérito</a></li>
+          <li><a href="#resposta">Resposta</a></li>
+          <li><a class="menu-film" href="#filme">O filme</a></li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ================================================================ Hero -->
+    <section class="hero" id="pergunta">
+      <div class="hero-bg"><img src="assets/filme-entardecer.jpg" alt="" fetchpriority="high"></div>
+      <div class="wrap">
+        <div class="hero-top">
+          <p class="eyebrow">OTO · Projeto SOMA · 2026/2027</p>
+          <h1>Que tradições ou costumes correm o risco de desaparecer pela influência de <em>culturas externas?</em></h1>
+          <p class="hero-deck">O nosso grupo foi a Esmoriz procurar a resposta na Arte Xávega: a pesca em que o barco larga a rede ao mar e a praia inteira a puxa para terra.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#tema">Começar o percurso</a>
+            <a class="btn btn-line" href="#filme">Ir direto ao filme</a>
+          </div>
+        </div>
+        <dl class="hero-meta">
+          <div><dt>Escola</dt><dd>Colégio de Lamas</dd></div>
+          <div><dt>Disciplinas</dt><dd>Economia C e Oficina de Multimédia<br>Prof. Carlos Guimarães</dd></div>
+          <div><dt>Local</dt><dd>Esmoriz, Espinho e Furadouro/Torreira</dd></div>
+          <div><dt>Grupo</dt><dd>Gustavo Sousa, Nicole Fernandes, Filipa Silva, Pedro Alves e Martim Gonçalves</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================================================================ 01 Tema -->
+    <section class="section" id="tema">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-num" aria-hidden="true">01</span>
+          <div>
+            <p class="eyebrow">O tema</p>
+            <h2>Três costumes em risco. <em>Uma</em> escolha.</h2>
+            <p class="lead">Antes de fechar o trabalho, o grupo pôs três tradições lado a lado. As três estão mais fracas do que estavam. Só uma passou a ser o projeto.</p>
+          </div>
+        </header>
+
+        <div class="tema reveal">
+          <div class="tema-tabs" role="tablist" aria-label="Tradições consideradas" aria-orientation="vertical">
+            <button class="tema-tab" role="tab" id="tt-1" aria-controls="tp-1" aria-selected="true" type="button">
+              <span class="idx">A</span><span class="nm">Arte Xávega</span><span class="tag">Escolhida</span>
+            </button>
+            <button class="tema-tab" role="tab" id="tt-2" aria-controls="tp-2" aria-selected="false" tabindex="-1" type="button">
+              <span class="idx">B</span><span class="nm">Transumância</span><span class="tag"></span>
+            </button>
+            <button class="tema-tab" role="tab" id="tt-3" aria-controls="tp-3" aria-selected="false" tabindex="-1" type="button">
+              <span class="idx">C</span><span class="nm">Mascarados e Entrudo</span><span class="tag"></span>
+            </button>
+          </div>
+
+          <div>
+            <div class="tema-panel" role="tabpanel" id="tp-1" aria-labelledby="tt-1">
+              <h3>Arte Xávega</h3>
+              <dl>
+                <div><dt>O que é</dt><dd>Pesca de cerco puxada para a praia. A rede sai no barco e volta ao areal, antes com bois e hoje com tratores.</dd></div>
+                <div><dt>O que a ameaça</dt><dd>Quotas, pesca industrial, pouco rendimento e poucos jovens empurram-na para fora.</dd></div>
+              </dl>
+              <p class="tema-note">É esta a tradição que o resto do percurso acompanha, da praia de Esmoriz até à resposta final.</p>
+            </div>
+            <div class="tema-panel" role="tabpanel" id="tp-2" aria-labelledby="tt-2" hidden>
+              <h3>Transumância</h3>
+              <dl>
+                <div><dt>O que é</dt><dd>A subida sazonal dos rebanhos, do vale no inverno ao cimo da serra no verão.</dd></div>
+                <div><dt>O que a ameaça</dt><dd>O interior esvazia-se, a pastorícia intensiva substitui o caminho, e estradas e vedações cortam o percurso.</dd></div>
+              </dl>
+            </div>
+            <div class="tema-panel" role="tabpanel" id="tp-3" aria-labelledby="tt-3" hidden>
+              <h3>Mascarados e Entrudo</h3>
+              <dl>
+                <div><dt>O que é</dt><dd>Rituais de inverno, com máscaras e fatos de franja, para marcar a passagem do ano.</dd></div>
+                <div><dt>O que a ameaça</dt><dd>O carnaval global ocupa o lugar do da aldeia. Em Podence o ritual resistiu. Noutras aldeias apagou-se.</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+
+        <a class="next reveal" href="#arte"><span>Seguinte</span><b>A arte →</b></a>
+      </div>
+    </section>
+
+    <!-- ================================================================ 02 A arte -->
+    <section class="section alt" id="arte">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-num" aria-hidden="true">02</span>
+          <div>
+            <p class="eyebrow">A arte</p>
+            <h2>O que é a <em>Arte Xávega?</em></h2>
+            <p class="lead">Uma das formas de pesca artesanal e comunitária mais antigas do litoral. Pratica-se nas praias entre Espinho e a Costa da Caparica, e também em sítios como Esmoriz, Torreira, Mira, Nazaré, a Praia da Tocha e a Meia Praia, em Lagos.</p>
+          </div>
+        </header>
+
+        <div class="lance reveal">
+          <figure class="lance-figure">
+            <svg id="lance-svg" viewBox="0 0 800 480" role="img" aria-labelledby="lance-t">
+              <title id="lance-t">Esquema de um lance visto de cima: o barco sai da praia, larga a rede em semicírculo, regressa, e a rede é puxada para o areal.</title>
+              <defs>
+                <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#0a1830"/>
+                  <stop offset="1" stop-color="#1a4678"/>
+                </linearGradient>
+              </defs>
+              <rect width="800" height="480" fill="url(#mar)"/>
+              <g fill="none" stroke="rgba(246,242,234,.12)" stroke-width="1.5" stroke-linecap="round">
+                <path d="M40 78q15-7 30 0t30 0t30 0"/>
+                <path d="M610 64q15-7 30 0t30 0t30 0"/>
+                <path d="M120 200q15-7 30 0t30 0t30 0"/>
+                <path d="M650 190q15-7 30 0t30 0t30 0"/>
+                <path d="M60 300q15-7 30 0t30 0t30 0"/>
+                <path d="M640 306q15-7 30 0t30 0t30 0"/>
+              </g>
+              <text class="lbl-sea lbl-zone" x="26" y="38">MAR</text>
+              <path d="M0 372C120 356 220 384 340 368S600 356 800 374V480H0Z" fill="#d9c9a3"/>
+              <path d="M0 372C120 356 220 384 340 368S600 356 800 374" fill="none" stroke="#f6f2ea" stroke-opacity=".55" stroke-width="2"/>
+              <text class="lbl-sand lbl-zone" x="26" y="466">PRAIA</text>
+
+              <g id="tractors" opacity="0">
+                <line id="rope-a" stroke="#3a3220" stroke-width="2" x1="250" y1="372" x2="250" y2="426"/>
+                <line id="rope-b" stroke="#3a3220" stroke-width="2" x1="550" y1="372" x2="550" y2="426"/>
+                <g id="tr-a"><rect x="-18" y="0" width="36" height="20" rx="3" fill="#17284b"/><circle cx="-10" cy="22" r="6" fill="#0a1830"/><circle cx="10" cy="22" r="6" fill="#0a1830"/><rect x="-6" y="-8" width="12" height="9" rx="2" fill="#b4532b"/></g>
+                <g id="tr-b"><rect x="-18" y="0" width="36" height="20" rx="3" fill="#17284b"/><circle cx="-10" cy="22" r="6" fill="#0a1830"/><circle cx="10" cy="22" r="6" fill="#0a1830"/><rect x="-6" y="-8" width="12" height="9" rx="2" fill="#b4532b"/></g>
+              </g>
+
+              <path id="net-body" fill="none" stroke="rgba(246,242,234,.38)" stroke-width="16" stroke-dasharray="1.5 5" stroke-linecap="butt"/>
+              <path id="net-line" fill="none" stroke="#f6f2ea" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <g id="fish" class="is-off" fill="#e9eef3">
+                <ellipse cx="392" cy="352" rx="6" ry="2.6"/><ellipse cx="404" cy="347" rx="6" ry="2.6"/>
+                <ellipse cx="398" cy="358" rx="6" ry="2.6"/><ellipse cx="410" cy="356" rx="6" ry="2.6"/>
+                <ellipse cx="386" cy="346" rx="6" ry="2.6"/>
+              </g>
+
+              <circle id="pt-a" cx="250" cy="372" r="6" fill="#f6f2ea" stroke="#b4532b" stroke-width="3"/>
+              <circle id="pt-b" cx="550" cy="372" r="6" fill="#f6f2ea" stroke="#b4532b" stroke-width="3" class="is-off"/>
+
+              <g id="boat">
+                <path d="M-20 3C-22-3-19-8-14-9L14-7C20-7 24-11 28-16C27-4 22 5 12 7L-14 7Z" fill="#b4532b" stroke="#f6f2ea" stroke-width="1.6" stroke-linejoin="round" transform="scale(1.25)"/>
+                <g fill="#f6f2ea"><circle cx="-9" cy="-1" r="2.6"/><circle cx="0" cy="-2" r="2.6"/><circle cx="9" cy="-3" r="2.6"/></g>
+              </g>
+
+              <text id="lb-a" class="lbl-sand" x="250" y="406" text-anchor="middle">Reçeiro</text>
+              <text id="lb-b" class="lbl-sand is-off" x="550" y="406" text-anchor="middle">Mão de barca</text>
+              <text id="lb-l" class="lbl-sea is-off" x="400" y="122" text-anchor="middle">Largadouro</text>
+              <text id="lb-s" class="lbl-sea is-off" x="400" y="318" text-anchor="middle">Saco</text>
+            </svg>
+          </figure>
+
+          <div class="lance-steps">
+            <ol>
+              <li>
+                <button class="lance-step" type="button" aria-expanded="true" data-step="1">
+                  <span class="n">01</span><span class="t">Saída ao mar</span>
+                  <span class="d"><p>O barco do mar tem fundo chato e proa alta e curva, feita para romper a rebentação. Leva a rede.</p></span>
+                </button>
+              </li>
+              <li>
+                <button class="lance-step" type="button" aria-expanded="false" data-step="2">
+                  <span class="n">02</span><span class="t">Lançamento</span>
+                  <span class="d"><p>Na praia fica o reçeiro, a ponta do cabo. O barco larga a rede em semicírculo e regressa com a outra ponta, a mão de barca.</p></span>
+                </button>
+              </li>
+              <li>
+                <button class="lance-step" type="button" aria-expanded="false" data-step="3">
+                  <span class="n">03</span><span class="t">Alagem</span>
+                  <span class="d"><p>As duas cordas são puxadas para o areal. Antigamente faziam-no juntas de bois. Hoje faz-se com tratores.</p></span>
+                </button>
+              </li>
+              <li>
+                <button class="lance-step" type="button" aria-expanded="false" data-step="4">
+                  <span class="n">04</span><span class="t">Na praia</span>
+                  <span class="d"><p>O saco chega com carapau, cavala, sardinha, por vezes robalo. As vareiras escolhem, carregam e vendem o peixe ali mesmo.</p></span>
+                </button>
+              </li>
+            </ol>
+            <div class="lance-ctrl"><button class="btn-text" id="lance-replay" type="button">Ver o lance outra vez</button></div>
+          </div>
+        </div>
+
+        <div class="numeros reveal">
+          <div><b data-count="600" data-suffix=" m">600 m</b><p>É o comprimento máximo de uma rede de xávega, de ponta a ponta.</p></div>
+          <div><b data-count="300" data-suffix=" m">300 m</b><p>Pode medir cada uma das mangas, os braços que cercam o peixe.</p></div>
+          <div><b>≈ 50<small>m</small></b><p>Tem o saco, a parte do fundo onde o peixe chega à praia.</p></div>
+          <div><b>34 → 12</b><p>Antigamente, um barco de dois remos levava 34 homens. Hoje, as tripulações têm entre 8 e 12.</p></div>
+        </div>
+
+        <div class="glossario reveal">
+          <div class="glossario-head">
+            <div>
+              <h3>As palavras da praia</h3>
+              <p>O vocabulário da faina, e não o do manual.</p>
+            </div>
+            <label class="search">
+              <svg viewBox="0 0 16 16" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg>
+              <input id="gloss-search" type="search" placeholder="Procurar uma palavra" autocomplete="off" aria-label="Procurar no glossário" aria-controls="gloss-list">
+            </label>
+          </div>
+          <dl class="gloss-list" id="gloss-list"></dl>
+          <p class="gloss-empty" id="gloss-empty" hidden>Nenhuma palavra com esse termo.</p>
+        </div>
+
+        <a class="next reveal" href="#risco"><span>Seguinte</span><b>O risco →</b></a>
+      </div>
+    </section>
+
+    <!-- ================================================================ 03 O risco -->
+    <section class="section dark risco" id="risco">
+      <div class="risco-bg" aria-hidden="true"><img src="assets/filme-sardinha.jpg" alt="" loading="lazy"></div>
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-num" aria-hidden="true">03</span>
+          <div>
+            <p class="eyebrow">A pressão de fora</p>
+            <h2>Porque está a <em>desaparecer?</em></h2>
+          </div>
+        </header>
+
+        <div class="metade reveal">
+          <span class="big" aria-hidden="true">½</span>
+          <p>Em apenas uma década, a Arte Xávega perdeu quase metade dos seus barcos.
+            <small>Estudo da Universidade de Coimbra, divulgado pelo Jornal de Notícias em 2024.</small>
+          </p>
+        </div>
+
+        <ol class="pressoes">
+          <li class="reveal" style="--d:0s">
+            <span class="n">01</span>
+            <h3>Pesca industrial</h3>
+            <p>A escala da xávega não compete com o preço do peixe de alto mar, nem com o do supermercado. O combustível também pesa.</p>
+          </li>
+          <li class="reveal" style="--d:.1s">
+            <span class="n">02</span>
+            <h3>Quotas</h3>
+            <p>Os limites europeus e nacionais, sobretudo de sardinha e carapau, batem com mais força nas companhas pequenas.</p>
+          </li>
+          <li class="reveal" style="--d:.2s">
+            <span class="n">03</span>
+            <h3>Menos jovens</h3>
+            <p>O trabalho é duro e o rendimento é incerto. As gerações novas procuram horários fixos e outra estabilidade. A arte deixa de passar de pais para filhos.</p>
+          </li>
+          <li class="reveal" style="--d:.3s">
+            <span class="n">04</span>
+            <h3>Turismo na praia</h3>
+            <p>Muitos areais da faina passaram a ser praias de banhistas. Há menos espaço, e menos paciência, para redes e tratores na areia.</p>
+          </li>
+        </ol>
+
+        <a class="next reveal" href="#arquivo"><span>Seguinte</span><b>Esmoriz e o arquivo →</b></a>
+      </div>
+    </section>
+
+    <!-- ================================================================ 04 Esmoriz e arquivo -->
+    <section class="section" id="arquivo">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-num" aria-hidden="true">04</span>
+          <div>
+            <p class="eyebrow">Esmoriz e o arquivo</p>
+            <h2>Será que esta tradição tem <em>risco de acabar?</em></h2>
+          </div>
+        </header>
+
+        <div class="esmoriz reveal">
+          <div class="esmoriz-text">
+            <h3>A pergunta do nosso cartaz.</h3>
+            <p>A Arte Xávega está documentada em Esmoriz pelo menos desde o século XVII. Nas fases iniciais, várias companhas destinavam parte das receitas às confrarias, que também estimulavam a pesca e ajudavam a fixar a arte na identidade da terra.</p>
+            <p class="agradece">O grupo deixa um agradecimento ao Senhor Telmo, pioneiro da arte xávega em Esmoriz. Foi a experiência dele que permitiu esclarecer a pergunta central do trabalho.</p>
+          </div>
+          <figure class="esmoriz-fig">
+            <img src="assets/filme-esmoriz.jpg" alt="Barco do mar pintado de amarelo, vermelho e azul, em terra, com a inscrição Mar de Esmoriz, Portugal. Ao fundo, casas da praia." loading="lazy">
+            <figcaption>Esmoriz, hoje. Fotograma do filme do grupo.</figcaption>
+          </figure>
+        </div>
+
+        <div class="arquivo-head reveal">
+          <h3>Quando a praia inteira ia ao lance</h3>
+          <p>Fotografias antigas reunidas pelo grupo, e uma imagem de hoje. Clica para ampliar.</p>
+        </div>
+
+        <div class="galeria reveal" id="galeria">
+          <button class="shot g7" type="button" data-cap="O S. Pedro, de proa alta, à espera da onda.">
+            <img src="assets/arquivo-speuro.jpg" alt="Barco de madeira de proa muito alta, com S. Pedro pintado no casco, na beira-mar. Há pessoas a bordo e troncos espalhados na areia." loading="lazy">
+            <span>O S. Pedro, de proa alta, à espera da onda.</span>
+          </button>
+          <button class="shot g5" type="button" data-cap="Já passaram a rebentação.">
+            <img src="assets/arquivo-mar.jpg" alt="O mesmo tipo de barco já no mar, com a tripulação junto à borda e um cabo a sair para a água." loading="lazy">
+            <span>Já passaram a rebentação.</span>
+          </button>
+          <button class="shot g4" type="button" data-cap="A sair para o largadouro.">
+            <img src="assets/arquivo-onda.jpg" alt="Barco a sair para o largo por entre as ondas, com muitos homens a bordo e rolos de cabo." loading="lazy">
+            <span>A sair para o largadouro.</span>
+          </button>
+          <button class="shot g4" type="button" data-cap="A alagem: a rede, as bóias, a companha.">
+            <img src="assets/arquivo-rede.jpg" alt="Rede estendida na areia, com bóias, e várias pessoas à volta de dois barcos de proa alta." loading="lazy">
+            <span>A alagem: a rede, as bóias, a companha.</span>
+          </button>
+          <button class="shot g4" type="button" data-cap="A rede, ainda a bordo.">
+            <img src="assets/arquivo-barco.jpg" alt="Três homens num barco, a tratar de uma rede. Um deles veste uma camisola vermelha e um gorro vermelho." loading="lazy">
+            <span>A rede, ainda a bordo.</span>
+          </button>
+          <button class="shot g5" type="button" data-cap="A praia enchia-se. A faina era da comunidade.">
+            <img src="assets/arquivo-comunidade.jpg" alt="Grupo de mulheres na praia, uma delas a apontar e a rir, com mais gente atrás." loading="lazy">
+            <span>A praia enchia-se. A faina era da comunidade.</span>
+          </button>
+          <button class="shot g7" type="button" data-cap="Esmoriz, hoje. O barco continua no areal.">
+            <img src="assets/hoje-esmoriz.webp" alt="Homem na praia, com um barco do mar pintado de vermelho, amarelo e verde atrás dele, e o mar ao fundo." loading="lazy" style="object-position:center 30%">
+            <span>Esmoriz, hoje. O barco continua no areal.</span>
+          </button>
+        </div>
+
+        <a class="next reveal" href="#trabalhos"><span>Seguinte</span><b>Os nossos trabalhos →</b></a>
+      </div>
+    </section>
+
+    <!-- ================================================================ 05 Trabalhos -->
+    <section class="section alt" id="trabalhos">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-num" aria-hidden="true">05</span>
+          <div>
+            <p class="eyebrow">Os nossos trabalhos</p>
+            <h2>Do primeiro pitch ao <em>cartaz.</em></h2>
+            <p class="lead">O projeto foi feito por etapas. Aqui está cada uma delas, páginas incluídas. Podes folhear tudo sem sair do site.</p>
+          </div>
+        </header>
+
+        <div class="reveal">
+          <div class="dossier-tabs" role="tablist" aria-label="Trabalhos do grupo">
+            <button class="dossier-tab" role="tab" id="dt-pitch" aria-selected="true" aria-controls="dossier-panel" data-doc="pitch" type="button"><b>Pitch</b><small>9 páginas</small></button>
+            <button class="dossier-tab" role="tab" id="dt-portefolio" aria-selected="false" tabindex="-1" aria-controls="dossier-panel" data-doc="portefolio" type="button"><b>Portefólio</b><small>11 páginas</small></button>
+            <button class="dossier-tab" role="tab" id="dt-cartaz" aria-selected="false" tabindex="-1" aria-controls="dossier-panel" data-doc="cartaz" type="button"><b>Cartaz</b><small>Para afixar</small></button>
+            <button class="dossier-tab" role="tab" id="dt-apresentacao" aria-selected="false" tabindex="-1" aria-controls="dossier-panel" data-doc="apresentacao" type="button"><b>Apresentação</b><small>11 páginas</small></button>
+          </div>
+
+          <div class="dossier-body" id="dossier-panel" role="tabpanel" aria-labelledby="dt-pitch">
+            <div class="dossier-info">
+              <h3 id="doc-title">Pitch</h3>
+              <p id="doc-desc"></p>
+              <a class="btn" id="doc-link" href="https://vroiobaxpjknutlmupgy.storage.supabase.co/storage/v1/object/public/oto-xavega/pitch.pdf" target="_blank" rel="noopener">Abrir o PDF</a>
+              <ul class="pager" id="doc-pager" aria-label="Páginas"></ul>
+            </div>
+            <div class="stage" id="stage" tabindex="0" aria-label="Visualizador. Usa as setas do teclado para mudar de página.">
+              <img class="stage-img" id="stage-img" src="pages/pitch-01.jpg" alt="Pitch, página 1.">
+              <button class="stage-nav stage-prev" id="stage-prev" type="button" aria-label="Página anterior">←</button>
+              <button class="stage-nav stage-next" id="stage-next" type="button" aria-label="Página seguinte">→</button>
+              <span class="stage-count" id="stage-count" aria-live="polite">1 / 9</span>
+            </div>
+          </div>
+        </div>
+
+        <a class="next reveal" href="#inquerito"><span>Seguinte</span><b>O inquérito →</b></a>
+      </div>
+    </section>
+
+    <!-- ================================================================ 06 Inquérito -->
+    <section class="section" id="inquerito">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-num" aria-hidden="true">06</span>
+          <div>
+            <p class="eyebrow">O inquérito</p>
+            <h2>Agora a pergunta é <em>tua.</em></h2>
+            <p class="lead">No portefólio, o inquérito à população ficou em aberto. Aqui funciona. Responde em menos de um minuto e vê, em tempo real, o que as outras pessoas disseram.</p>
+          </div>
+        </header>
+
+        <div class="survey">
+          <div class="survey-card reveal" id="survey-card">
+            <form id="form-inquerito" novalidate>
+              <div class="survey-progress">
+                <span id="step-label">1 de 5</span>
+                <div class="track"><i id="step-bar"></i></div>
+              </div>
+
+              <div class="step is-active" data-step="1">
+                <label class="q" for="tradicao">Que tradição ou costume achas que corre o risco de desaparecer?</label>
+                <textarea id="tradicao" name="tradicao" minlength="3" maxlength="180" placeholder="A arte xávega, o entrudo da tua terra, um ofício…"></textarea>
+                <span class="conta" id="conta">0 / 180</span>
+              </div>
+
+              <fieldset class="step" data-step="2">
+                <legend class="q">Onde costumas comprar o peixe?</legend>
+                <div class="tiles">
+                  <label class="tile"><input type="radio" name="onde" value="supermercado"><span>Supermercado</span></label>
+                  <label class="tile"><input type="radio" name="onde" value="peixaria"><span>Peixaria</span></label>
+                  <label class="tile"><input type="radio" name="onde" value="mercado"><span>Mercado</span></label>
+                  <label class="tile"><input type="radio" name="onde" value="praia"><span>Na praia</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="step" data-step="3">
+                <legend class="q">Sabes o que é a Arte Xávega?</legend>
+                <div class="tiles two">
+                  <label class="tile"><input type="radio" name="sabe" value="sim"><span>Sim</span></label>
+                  <label class="tile"><input type="radio" name="sabe" value="nao"><span>Não</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="step" data-step="4">
+                <legend class="q">Já assististe a um lance ou compraste peixe da xávega?</legend>
+                <div class="tiles two">
+                  <label class="tile"><input type="radio" name="assistiu" value="sim"><span>Sim</span></label>
+                  <label class="tile"><input type="radio" name="assistiu" value="nao"><span>Não</span></label>
+                </div>
+              </fieldset>
+
+              <div class="step" data-step="5">
+                <label class="q" for="nome">Queres assinar a tua resposta?</label>
+                <input id="nome" name="nome" type="text" maxlength="40" autocomplete="given-name" placeholder="Um nome, ou deixa em branco">
+                <p class="priv">A resposta fica visível no mural, para toda a gente. Não escrevas contactos nem dados pessoais.</p>
+              </div>
+
+              <p id="form-status" class="status" role="status" aria-live="polite"></p>
+              <div class="form-actions">
+                <button class="btn-text" id="voltar" type="button" hidden>Voltar</button>
+                <button class="btn" id="seguinte" type="button">Seguinte</button>
+                <button class="btn" id="enviar" type="submit" hidden>Publicar a minha resposta</button>
+              </div>
+            </form>
+
+            <div class="thanks" id="thanks" hidden>
+              <h3>Obrigado.</h3>
+              <p>A tua resposta já está no mural. Assim fica ao lado das outras.</p>
+              <ul class="compare" id="compare"></ul>
+              <button class="btn-text" id="outra" type="button">Dar outra resposta</button>
+            </div>
+          </div>
+
+          <div class="live reveal" id="live" aria-live="polite">
+            <div class="live-head">
+              <p class="tag"><span class="pulse" aria-hidden="true"></span>Ao vivo</p>
+              <p class="live-count"><b id="total-num">0</b><span id="total-txt">respostas</span></p>
+            </div>
+
+            <div class="rings">
+              <div class="ring">
+                <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" id="ring-sabe" cx="50" cy="50" r="42"/></svg>
+                <div><b id="pct-sabe">–</b><span>sabem o que é a Arte Xávega</span></div>
+              </div>
+              <div class="ring">
+                <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" id="ring-viu" cx="50" cy="50" r="42"/></svg>
+                <div><b id="pct-viu">–</b><span>já viram um lance ou compraram esse peixe</span></div>
+              </div>
+            </div>
+
+            <div class="live-block">
+              <h4>Onde se compra o peixe</h4>
+              <div id="bars"></div>
+            </div>
+
+            <div class="live-block">
+              <h4>Tradições mais citadas</h4>
+              <ol class="temas" id="temas"></ol>
+              <p class="empty" id="temas-empty">Ainda ninguém nomeou uma tradição. A primeira pode ser a tua.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mural reveal" id="mural">
+          <div class="mural-head">
+            <h3>O que as pessoas dizem</h3>
+            <div class="chips" id="chips" role="group" aria-label="Filtrar opiniões"></div>
+          </div>
+          <div class="mural-grid" id="voices"></div>
+          <div class="mural-more"><button class="btn-text" id="mais" type="button" hidden>Ver mais opiniões</button></div>
+        </div>
+
+        <a class="next reveal" href="#resposta"><span>Seguinte</span><b>A resposta do grupo →</b></a>
+      </div>
+    </section>
+
+    <!-- ================================================================ 07 Resposta -->
+    <section class="section alt" id="resposta">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-num" aria-hidden="true">07</span>
+          <div>
+            <p class="eyebrow">A resposta do grupo</p>
+            <h2 class="statement">Está em risco. E, nalguns sítios, é <em>de fora</em> que lhe chega auxílio.</h2>
+          </div>
+        </header>
+
+        <div class="resposta-cols reveal">
+          <article>
+            <h3>O que a empurra</h3>
+            <p>A Arte Xávega é um exemplo claro de uma tradição em risco. As pressões vêm de fora: a pesca industrial, o peixe barato, as quotas, o turismo que ocupa o areal e uma geração que procura empregos mais estáveis e menos duros.</p>
+          </article>
+          <article>
+            <h3>O que ainda a segura</h3>
+            <p>Nalguns sítios a xávega sobrevive porque passou a ser vista como cultura. Na Praia da Tocha, um projeto de preservação recebeu o Prémio Europa Nostra. Em Lagos, a câmara passou a apoiar os lances na Meia Praia. Hoje a arte vive menos como profissão e mais como herança.</p>
+          </article>
+        </div>
+
+        <div class="fecho reveal">
+          <p>O que o grupo leva deste trabalho é simples: ouvir quem vive a tradição, em vez de só ler sobre ela. Entrevistaram pescadores, vareiras e moradores, e filmaram o que viram para que não fique só na memória de quem o viveu.</p>
+          <aside>
+            <p id="eco-txt">O inquérito deste site ainda não tem respostas. Dá-lhe a primeira.</p>
+            <a class="btn" href="#inquerito">Responder ao inquérito</a>
+          </aside>
+        </div>
+
+        <a class="next reveal" href="#filme"><span>Por fim</span><b>O filme →</b></a>
+      </div>
+    </section>
+
+    <!-- ================================================================ 08 Filme -->
+    <section class="section dark filme" id="filme">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-num" aria-hidden="true">08</span>
+          <div>
+            <p class="eyebrow">O projeto principal</p>
+            <h2>Para que não fique só <em>na memória.</em></h2>
+            <p class="lead">Registámos em vídeo a história, a tradição e o estado atual da Arte Xávega. É este filme que reúne o que ouvimos na praia, e a resposta à pergunta com que começámos.</p>
+          </div>
+        </header>
+
+        <div class="player reveal" id="player">
+          <video id="filme-video" controls playsinline preload="none">
+            <source src="https://vroiobaxpjknutlmupgy.storage.supabase.co/storage/v1/object/public/oto-xavega/documentario.mp4" type="video/mp4">
+            O teu navegador não consegue reproduzir este vídeo.
+          </video>
+          <button class="player-cover" id="player-cover" type="button" style="background-image:url('assets/filme-entardecer.jpg')" aria-label="Ver o filme">
+            <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg></span>
+            <span class="cap"><b>Arte Xávega · O filme</b><span>6 min 20 s</span></span>
+          </button>
+        </div>
+
+        <dl class="ficha reveal">
+          <div><dt>Onde foi filmado</dt><dd>Esmoriz, Espinho e Furadouro/Torreira</dd></div>
+          <div><dt>Quem fala</dt><dd>Pescadores, vareiras e moradores</dd></div>
+          <div><dt>Projeto</dt><dd>OTO · Projeto SOMA 2026/2027</dd></div>
+        </dl>
+        <p class="ficha-note">O filme está em alta qualidade, por isso só começa a carregar quando carregas em play.</p>
+
+        <p class="final-quote reveal">Se ninguém a registar, a xávega fica só na memória de quem a viveu.<span>Grupo OTO · Colégio de Lamas</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo-colegio-claro.png" alt="Colégio de Lamas">
+          <p><strong>Colégio de Lamas</strong></p>
+          <p>Oficina de Trabalho Orientado</p>
+          <p>Economia C e Oficina de Multimédia</p>
+          <p>Professor Carlos Guimarães</p>
+        </div>
+        <div>
+          <h4>O grupo</h4>
+          <p>Gustavo Sousa</p>
+          <p>Nicole Fernandes</p>
+          <p>Filipa Silva</p>
+          <p>Pedro Alves</p>
+          <p>Martim Gonçalves</p>
+        </div>
+        <div>
+          <details class="fontes">
+            <summary>Fontes consultadas</summary>
+            <ul>
+              <li>Museu Municipal de Espinho, sobre a pesca com Arte Xávega e o barco do mar.</li>
+              <li>Câmara Municipal de Espinho e Câmara Municipal de Lagos.</li>
+              <li>Município de Cantanhede, 2023, sobre o Prémio Europa Nostra na Praia da Tocha.</li>
+              <li>Gato, A. Dissertação de mestrado na Universidade Aberta sobre a Arte Xávega em Sesimbra e no Meco.</li>
+              <li>Universidade Aberta, 2012, estudo sobre a comunidade piscatória da Costa da Caparica.</li>
+              <li>Jornal de Notícias, 2024, estudo da Universidade de Coimbra sobre o declínio da Arte Xávega.</li>
+              <li>Barlavento, 2026, sobre o apoio de Lagos à Arte Xávega da Meia Praia.</li>
+              <li>Entrevistas e filmagens do grupo em Esmoriz, Espinho e Furadouro/Torreira.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>OTO · Projeto SOMA · 2026/2027</span>
+        <a href="#pergunta">Voltar ao início ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Imagem ampliada">
+    <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Fechar">✕</button>
+    <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Anterior">←</button>
+    <button class="lb-btn lb-next" id="lb-next" type="button" aria-label="Seguinte">→</button>
+    <div class="lb-stage"><img id="lb-img" alt=""></div>
+    <p class="lb-cap" id="lb-cap"></p>
+  </dialog>
+
+  <noscript><p style="padding:20px;text-align:center">Algumas partes desta página precisam de JavaScript, como o inquérito.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
