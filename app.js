@@ -34,6 +34,9 @@ window.addEventListener("scroll", onScroll, { passive: true });
 window.addEventListener("resize", onScroll);
 onScroll();
 
+const start = document.getElementById((location.hash || "#tema").slice(1));
+if (start) start.scrollIntoView({ behavior: "instant", block: "start" });
+
 const links = new Map($$("#menu a").map((a) => [a.getAttribute("href").slice(1), a]));
 const sectionObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {

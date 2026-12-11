@@ -15,7 +15,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <script>
+    document.documentElement.classList.add("js");
+    if (!location.hash || location.hash === "#") {
+      history.scrollRestoration = "manual";
+      history.replaceState(null, "", location.pathname + location.search + "#tema");
+    }
+  </script>
 </head>
 <body>
   <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
@@ -23,7 +29,7 @@
 
   <header class="topbar" id="topbar">
     <div class="topbar-in">
-      <a class="brand" href="#pergunta" aria-label="Colégio de Lamas, início">
+      <a class="brand" href="#tema" aria-label="Colégio de Lamas, início">
         <img class="logo-light" src="assets/logo-colegio-claro.png" alt="Colégio de Lamas">
         <img class="logo-dark" src="assets/logo-colegio.png" alt="" aria-hidden="true">
       </a>
@@ -604,7 +610,7 @@
       </div>
       <div class="footer-base">
         <span>OTO · Projeto SOMA · 2026/2027</span>
-        <a href="#pergunta">Voltar ao início ↑</a>
+        <a href="#tema">Voltar ao início ↑</a>
       </div>
     </div>
   </footer>
@@ -618,6 +624,17 @@
   </dialog>
 
   <noscript><p style="padding:20px;text-align:center">Algumas partes desta página precisam de JavaScript, como o inquérito.</p></noscript>
+  <script>
+    (function () {
+      const el = document.getElementById((location.hash || "#tema").slice(1));
+      if (!el) return;
+      const html = document.documentElement;
+      const prev = html.style.scrollBehavior;
+      html.style.scrollBehavior = "auto";
+      el.scrollIntoView({ block: "start" });
+      html.style.scrollBehavior = prev;
+    })();
+  </script>
   <script type="module" src="app.js"></script>
 </body>
 </html>
