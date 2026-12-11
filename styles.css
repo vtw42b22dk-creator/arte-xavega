@@ -626,61 +626,6 @@ h1 {
 .numeros b small { font-size: 0.45em; letter-spacing: 0; margin-left: 4px; color: var(--muted); }
 .numeros p { margin: 12px 0 0; font-size: 0.95rem; color: var(--muted); max-width: 26ch; }
 
-/* glossário */
-
-.glossario { margin-top: clamp(72px, 9vw, 130px); }
-
-.glossario-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 20px 40px;
-  margin-bottom: 28px;
-}
-.glossario-head h3 {
-  font-size: clamp(1.8rem, 3.2vw, 2.7rem);
-  line-height: 1.05;
-}
-.glossario-head p { margin: 8px 0 0; color: var(--muted); }
-
-.search { position: relative; width: min(100%, 340px); }
-.search input {
-  width: 100%;
-  padding: 12px 4px 12px 30px;
-  border: 0;
-  border-bottom: 1px solid var(--rule-strong);
-  border-radius: 0;
-  background: none;
-  font: inherit;
-  color: inherit;
-}
-.search input:focus { outline: none; border-color: var(--clay); }
-.search svg {
-  position: absolute;
-  left: 4px;
-  top: 50%;
-  width: 16px;
-  height: 16px;
-  margin-top: -8px;
-  stroke: var(--muted);
-}
-
-.gloss-list {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0 clamp(24px, 3.4vw, 48px);
-  margin: 0;
-}
-.gloss-item {
-  padding: 18px 0 14px;
-  border-top: 1px solid var(--rule);
-}
-.gloss-item dt { font-family: var(--serif); font-size: 1.35rem; letter-spacing: -0.01em; }
-.gloss-item dd { margin: 4px 0 0; font-size: 0.97rem; color: var(--muted); }
-.gloss-item mark { background: rgba(180, 83, 43, 0.22); color: inherit; padding: 0 1px; }
-.gloss-empty { margin-top: 20px; color: var(--muted); }
-
 /* --------------------------------------------------------------------------
    03 · O risco
    -------------------------------------------------------------------------- */
@@ -1478,7 +1423,6 @@ figcaption {
   .numeros > div:nth-child(n+3) { border-top: 1px solid var(--rule); margin-top: 28px; }
   .pressoes li:nth-child(3) { padding-left: 0; border-left: 0; }
   .pressoes li:nth-child(n+3) { margin-top: 30px; }
-  .gloss-list { grid-template-columns: 1fr 1fr; }
   .hero-meta { grid-template-columns: 1fr 1fr; }
   .ficha { grid-template-columns: 1fr; }
   .ficha > div, .ficha > div + div { padding: 18px 0 0; border-left: 0; }
@@ -1495,7 +1439,7 @@ figcaption {
   .hero { padding-top: 112px; }
   .hero-bg img { object-position: 20% center; }
   .hero-meta { gap: 16px; font-size: 0.84rem; }
-  .gloss-list, .rings { grid-template-columns: 1fr; }
+  .rings { grid-template-columns: 1fr; }
   .numeros, .pressoes { grid-template-columns: 1fr; }
   .numeros > div, .numeros > div + div { padding: 22px 0 6px; border-left: 0; margin-top: 0; border-top: 1px solid var(--rule); }
   .numeros > div:first-child { border-top: 0; }

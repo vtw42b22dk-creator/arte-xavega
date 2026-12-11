@@ -265,49 +265,6 @@ rovingTabs(temaTabs, (tab) => {
   }, { threshold: 0.45 }).observe(svg);
 })();
 
-/* ---------------------------------------------------------------- glossário */
-
-(function glossario() {
-  const TERMS = [
-    ["Arte", "O conjunto da rede: os cabos, as mangas e o saco."],
-    ["Arrais", "O mestre que comanda a companha e decide quando e onde se faz o lance."],
-    ["Companha", "O grupo de pescadores que trabalha junto, com o mesmo barco e a mesma rede."],
-    ["Barco do mar", "A embarcação de fundo chato e proa alta e curva, feita para passar a rebentação."],
-    ["Lance", "Cada vez que a rede é lançada ao mar e puxada de volta para a praia."],
-    ["Largadouro", "O ponto no mar onde o barco larga a rede."],
-    ["Reçeiro", "A ponta do cabo que fica presa na praia quando o barco sai."],
-    ["Mão de barca", "A outra ponta do cabo, que o barco traz para terra quando regressa."],
-    ["Mangas", "Os dois braços compridos da rede, que cercam o cardume."],
-    ["Saco", "A parte do fundo da rede, onde o peixe fica preso."],
-    ["Alagem", "O momento de puxar os cabos e a rede para o areal."],
-    ["Vareira", "A mulher que escolhe, carrega e vende o peixe acabado de chegar à praia."]
-  ];
-  const list = $("#gloss-list");
-  const input = $("#gloss-search");
-  const empty = $("#gloss-empty");
-
-  const plain = (text) => [...text].map((c) => c.normalize("NFD").replace(/[\u0300-\u036f]/g, "")).join("").toLowerCase();
-  const esc = (text) => text.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-
-  function mark(text, query) {
-    if (!query) return esc(text);
-    const i = plain(text).indexOf(query);
-    if (i < 0) return esc(text);
-    return `${esc(text.slice(0, i))}<mark>${esc(text.slice(i, i + query.length))}</mark>${esc(text.slice(i + query.length))}`;
-  }
-
-  function render() {
-    const q = plain(input.value.trim());
-    const found = TERMS.filter(([t, d]) => !q || plain(t).includes(q) || plain(d).includes(q));
-    list.innerHTML = found.map(([t, d]) => `
-      <div class="gloss-item"><dt>${mark(t, q)}</dt><dd>${mark(d, q)}</dd></div>`).join("");
-    empty.hidden = found.length > 0;
-  }
-
-  input.addEventListener("input", render);
-  render();
-})();
-
 /* ---------------------------------------------------------------- lightbox */
 
 const lb = $("#lightbox");
@@ -374,7 +331,7 @@ shots.forEach((b, i) => b.addEventListener("click", () => {
     },
     portefolio: {
       title: "Portefólio",
-      desc: "O percurso inteiro: as ideias iniciais, a faina explicada, o glossário, os números, a conclusão e as fontes.",
+      desc: "O percurso inteiro: as ideias iniciais, a faina explicada, os números, a conclusão e as fontes.",
       pages: 11,
       file: (i) => `pages/portefolio-${pad(i)}.jpg`,
       pdf: "https://vroiobaxpjknutlmupgy.storage.supabase.co/storage/v1/object/public/oto-xavega/portefolio.pdf",
