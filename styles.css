@@ -28,6 +28,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+#pergunta { scroll-margin-top: -76px; }
 
 body {
   margin: 0;

@@ -34,8 +34,24 @@ window.addEventListener("scroll", onScroll, { passive: true });
 window.addEventListener("resize", onScroll);
 onScroll();
 
-const start = document.getElementById((location.hash || "#tema").slice(1));
-if (start) start.scrollIntoView({ behavior: "instant", block: "start" });
+function openAtStart() {
+  const id = (location.hash || "").replace("#", "");
+  if (!id || id === "pergunta") {
+    window.scrollTo(0, 0);
+    return;
+  }
+  document.getElementById(id)?.scrollIntoView({ behavior: "instant", block: "start" });
+}
+openAtStart();
+window.addEventListener("pageshow", openAtStart);
+
+$$('a[href="#pergunta"]').forEach((a) => {
+  a.addEventListener("click", (e) => {
+    e.preventDefault();
+    history.pushState(null, "", location.pathname + location.search);
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  });
+});
 
 const links = new Map($$("#menu a").map((a) => [a.getAttribute("href").slice(1), a]));
 const sectionObserver = new IntersectionObserver((entries) => {

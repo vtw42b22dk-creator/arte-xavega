@@ -17,9 +17,9 @@
   <link rel="stylesheet" href="styles.css">
   <script>
     document.documentElement.classList.add("js");
-    if (!location.hash || location.hash === "#") {
-      history.scrollRestoration = "manual";
-      history.replaceState(null, "", location.pathname + location.search + "#tema");
+    history.scrollRestoration = "manual";
+    if (!location.hash || location.hash === "#" || location.hash === "#pergunta") {
+      history.replaceState(null, "", location.pathname + location.search);
     }
   </script>
 </head>
@@ -29,7 +29,7 @@
 
   <header class="topbar" id="topbar">
     <div class="topbar-in">
-      <a class="brand" href="#tema" aria-label="Colégio de Lamas, início">
+      <a class="brand" href="#pergunta" aria-label="Colégio de Lamas, início">
         <img class="logo-light" src="assets/logo-colegio-claro.png" alt="Colégio de Lamas">
         <img class="logo-dark" src="assets/logo-colegio.png" alt="" aria-hidden="true">
       </a>
@@ -610,7 +610,7 @@
       </div>
       <div class="footer-base">
         <span>OTO · Projeto SOMA · 2026/2027</span>
-        <a href="#tema">Voltar ao início ↑</a>
+        <a href="#pergunta">Voltar ao início ↑</a>
       </div>
     </div>
   </footer>
@@ -626,12 +626,12 @@
   <noscript><p style="padding:20px;text-align:center">Algumas partes desta página precisam de JavaScript, como o inquérito.</p></noscript>
   <script>
     (function () {
-      const el = document.getElementById((location.hash || "#tema").slice(1));
-      if (!el) return;
+      const id = (location.hash || "").replace("#", "");
       const html = document.documentElement;
       const prev = html.style.scrollBehavior;
       html.style.scrollBehavior = "auto";
-      el.scrollIntoView({ block: "start" });
+      if (!id || id === "pergunta") window.scrollTo(0, 0);
+      else document.getElementById(id)?.scrollIntoView({ block: "start" });
       html.style.scrollBehavior = prev;
     })();
   </script>
