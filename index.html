@@ -18,9 +18,7 @@
   <script>
     document.documentElement.classList.add("js");
     history.scrollRestoration = "manual";
-    if (!location.hash || location.hash === "#" || location.hash === "#pergunta") {
-      history.replaceState(null, "", location.pathname + location.search);
-    }
+    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
   </script>
 </head>
 <body>
@@ -626,12 +624,10 @@
   <noscript><p style="padding:20px;text-align:center">Algumas partes desta página precisam de JavaScript, como o inquérito.</p></noscript>
   <script>
     (function () {
-      const id = (location.hash || "").replace("#", "");
       const html = document.documentElement;
       const prev = html.style.scrollBehavior;
       html.style.scrollBehavior = "auto";
-      if (!id || id === "pergunta") window.scrollTo(0, 0);
-      else document.getElementById(id)?.scrollIntoView({ block: "start" });
+      window.scrollTo(0, 0);
       html.style.scrollBehavior = prev;
     })();
   </script>

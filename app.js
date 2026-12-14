@@ -35,12 +35,8 @@ window.addEventListener("resize", onScroll);
 onScroll();
 
 function openAtStart() {
-  const id = (location.hash || "").replace("#", "");
-  if (!id || id === "pergunta") {
-    window.scrollTo(0, 0);
-    return;
-  }
-  document.getElementById(id)?.scrollIntoView({ behavior: "instant", block: "start" });
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  window.scrollTo(0, 0);
 }
 openAtStart();
 window.addEventListener("pageshow", openAtStart);
